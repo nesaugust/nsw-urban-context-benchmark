@@ -24,7 +24,6 @@ Requirements:
     pip install pandas numpy openpyxl tqdm
 """
 
-from importlib.resources import files
 import json
 import warnings
 import numpy as np

@@ -34,19 +34,19 @@ Important limitations
 
 PowerShell setup
 ----------------
-$env:TICKETMASTER_API_KEY="KoO0tugWwgV1LcSVe0ykl6Lsb58IRXZ2"
-$env:TFNSW_API_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiIwSkVsRERJWTZyYU83YjgxSFU1S2NGMURjd1NZS2ZFYW9qZ3V6amlGZTRnIiwiaWF0IjoxNzgxNDI5NTA1fQ.vsQbFNTnyYDmtFBqdVf2GFUOiE5OTKLkYBzhFj3YTUY"
-python 01_download_all_data_clean.py
+$env:TICKETMASTER_API_KEY="your_key"
+$env:TFNSW_API_KEY="your_key"
+python scripts/01_download_data.py
 
 Run one section only
 --------------------
-python 01_download_all_data_clean.py --only weather
-python 01_download_all_data_clean.py --only holidays
-python 01_download_all_data_clean.py --only events
-python 01_download_all_data_clean.py --only crashes
-python 01_download_all_data_clean.py --only transport
-python 01_download_all_data_clean.py --only traffic
-python 01_download_all_data_clean.py --only pedestrian
+python scripts/01_download_data.py --only weather
+python scripts/01_download_data.py --only holidays
+python scripts/01_download_data.py --only events
+python scripts/01_download_data.py --only crashes
+python scripts/01_download_data.py --only transport
+python scripts/01_download_data.py --only traffic
+python scripts/01_download_data.py --only pedestrian
 """
 
 from __future__ import annotations

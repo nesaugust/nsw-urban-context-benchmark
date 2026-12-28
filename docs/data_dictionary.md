@@ -1,7 +1,7 @@
 # Topic 3 — Data Dictionary
 ## Weather, Events & Urban Context Benchmark — NSW
 
-All data lives under: `C:\Users\agnes\Downloads\Capstone\weather_env\data\`
+All data lives under: `data/`
 
 ---
 
