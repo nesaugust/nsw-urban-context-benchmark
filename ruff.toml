@@ -1,0 +1,5 @@
+line-length = 120
+extend-exclude = ["scripts", "app.py", "*.ipynb"]
+
+[lint]
+select = ["E", "F", "I", "B"]
